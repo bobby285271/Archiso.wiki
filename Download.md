@@ -8,4 +8,4 @@
 | [2019.06.24](https://dev.tencent.com/u/bobby285271/p/Archiso-pkglist/git/raw/361320a635ebbe14841427400aa84ba5b430a424/pkglist.x86_64.txt) | N/A | `oss://bobby285271/plasma-2019.06.24-x86_64.iso` |
 | [2019.06.22](https://dev.tencent.com/u/bobby285271/p/Archiso-pkglist/git/raw/4fd169a323768e489d1a259b9c6de86daa48c59c/pkglist.x86_64.txt) | [下载](https://pan.baidu.com/s/1BImpspSVQ6EdZp70Ze0xmA) `sspj` | `oss://bobby285271/plasma-2019.06.22-x86_64.iso` |
 | 2019.06.21 | N/A | `oss://bobby285271/plasma-2019.06.21-x86_64.iso` |
-| 2019.06.20 | [下载](https://pan.baidu.com/s/1KhfF4QWVGZU4Qiq19n5MhQ) `ir9a` | `oss://bobby285271/plasma-2019.06.20-x86_64.iso` |
+| 2019.06.20 | [下载](https://pan.baidu.com/s/1KhfF4QWVGZU4Qiq19n5MhQ) `ir9a` | N/A |
