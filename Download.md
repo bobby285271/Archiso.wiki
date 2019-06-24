@@ -1,5 +1,5 @@
 # 下载
-安装镜像大小约 1.2G。下载镜像之前，请确认你已经仔细阅读了 Wiki 上的所有页面。
+安装镜像大小约 1.2G。软件包变更记录可以在 [这里](https://dev.tencent.com/u/bobby285271/p/Archiso-pkglist) 查询。下载镜像之前，请确认你已经仔细阅读了 Wiki 上的所有页面。
 
 > **阿里云 OSS 下载方式** 注意事项：请使用 [Ossutil](https://help.aliyun.com/document_detail/120075.html) 并通过 [请求者付费模式](https://help.aliyun.com/document_detail/91337.html) 获取文件。下载过程中产生的 [流量费用](https://www.aliyun.com/price/product#/oss/detail) 由请求者承担。
 
