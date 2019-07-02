@@ -8,9 +8,9 @@
 
 | 软件包列表 | 百度网盘 | 阿里云 OSS |
 |:---:|:---:|:---:|
+| [2019.07.02](https://dev.tencent.com/u/bobby285271/p/Archiso-pkglist/git/raw/74b202cba3dda1902ada09c9124e76ce2bca43b8/pkglist.x86_64.txt) | N/A | `oss://bobby285271/plasma-2019.07.02-x86_64.iso` |
 | [2019.06.30](https://dev.tencent.com/u/bobby285271/p/Archiso-pkglist/git/raw/11e60101113ed455c7448fd4f8bdbfb911015071/pkglist.x86_64.txt) | N/A | `oss://bobby285271/plasma-2019.06.30-x86_64.iso` |
 | [2019.06.26](https://dev.tencent.com/u/bobby285271/p/Archiso-pkglist/git/raw/ac060f1cf4fa605d962c616cc41b6b0732ca6fe4/pkglist.x86_64.txt) | N/A | `oss://bobby285271/plasma-2019.06.26-x86_64.iso` |
-| [2019.06.24](https://dev.tencent.com/u/bobby285271/p/Archiso-pkglist/git/raw/361320a635ebbe14841427400aa84ba5b430a424/pkglist.x86_64.txt) | N/A | `oss://bobby285271/plasma-2019.06.24-x86_64.iso` |
 | [2019.06.22](https://dev.tencent.com/u/bobby285271/p/Archiso-pkglist/git/raw/4fd169a323768e489d1a259b9c6de86daa48c59c/pkglist.x86_64.txt) | [下载](https://pan.baidu.com/s/1BImpspSVQ6EdZp70Ze0xmA) `sspj` | N/A |
 | 2019.06.20 | [下载](https://pan.baidu.com/s/1KhfF4QWVGZU4Qiq19n5MhQ) `ir9a` | N/A |
 
@@ -18,4 +18,4 @@
 以下版本的镜像不再被支持，如需获取最近一个月内发布的镜像，请联系 [rjl931189261@126.com](mailto:rjl931189261@126.com)。
 
 ### 2019
-2019.06.21。
+2019.06.21、[2019.06.24](https://dev.tencent.com/u/bobby285271/p/Archiso-pkglist/git/raw/361320a635ebbe14841427400aa84ba5b430a424/pkglist.x86_64.txt)。
