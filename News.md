@@ -1,7 +1,7 @@
 # 新闻
 ## 项目主页调整
 > Bobby Rong 发布于 2019.07.02。
-从即日起项目首页调整为 https://archiso.bobby285271.top/，不再设置独立的下载页。
+从即日起项目首页调整为 https://archiso.bobby285271.top/ 且不再设置独立的下载页。
 
 ## 镜像信息调整
 > Bobby Rong 发布于 2019.06.23。
