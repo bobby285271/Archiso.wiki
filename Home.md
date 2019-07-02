@@ -5,7 +5,7 @@
 * [安装指南](https://github.com/bobby285271/Archiso/wiki/Installation) - 使用本镜像安装 Arch Linux。
 
 ## 了解项目详情 & 下载镜像
-* [请前往项目首页](https://github.com/bobby285271/Archiso/issues)
+* [请前往项目首页](https://archiso.bobby285271.top/)
 
 ## 获取帮助 & 意见反馈
 * [请前往 Issues 页面](https://github.com/bobby285271/Archiso/issues)
