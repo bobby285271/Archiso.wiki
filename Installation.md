@@ -19,7 +19,7 @@
 # pacstrap -i /mnt base base-devel plasma-workspace plasma-desktop xorg-server xorg-xinit \
 vlc plasma-nm spectacle konsole dolphin kate gwenview plasma-pa okular breeze-gtk plasma-browser-integration ark \
 sddm-kcm fcitx-im kcm-fcitx neofetch archiso xdg-user-dirs git wget aria2 firefox-i18n-zh-cn code virtualbox grub efibootmgr intel-ucode \
-adobe-source-sans-pro-fonts adobe-source-serif-pro-fonts adobe-source-han-sans-cn-fonts adobe-source-han-serif-cn-fonts ttf-liberation ttf-dejavu
+adobe-source-sans-pro-fonts adobe-source-serif-pro-fonts adobe-source-han-sans-cn-fonts adobe-source-han-serif-cn-fonts ttf-liberation ttf-dejavu ttf-inconsolata
 ```
 
 这样子就安装了（第一行内容）最小化的 KDE Plasma 桌面环境、（第二行）常用的 KDE 应用程序、（第三行）登录管理器（别忘了稍后设置 SDDM 开机启动）、引导器、Firefox 和基本的本地化支持，以及（第四行）常见字体。
