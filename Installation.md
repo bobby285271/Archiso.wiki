@@ -17,7 +17,7 @@
 可以将想装的软件一并写进命令中，例如这样子：
 ```plain
 # pacstrap -i /mnt base base-devel plasma-workspace plasma-desktop xorg-server xorg-xinit \
-vlc plasma-nm spectacle konsole dolphin kate gwenview plasma-pa breeze-gtk plasma-browser-integration ark kwalletmanager \
+vlc plasma-nm spectacle konsole dolphin kate gwenview plasma-pa breeze-gtk plasma-browser-integration ark kwalletmanager powerdevil \
 sddm-kcm fcitx-im kcm-fcitx neofetch archiso xdg-user-dirs git wget aria2 firefox-i18n-zh-cn code virtualbox grub efibootmgr intel-ucode bind-tools \
 adobe-source-sans-pro-fonts adobe-source-serif-pro-fonts adobe-source-han-sans-cn-fonts adobe-source-han-serif-cn-fonts ttf-liberation ttf-dejavu ttf-inconsolata
 ```
