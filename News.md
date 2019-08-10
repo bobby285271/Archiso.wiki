@@ -5,7 +5,7 @@
 
 [XFCE](https://xfce.org/) 4.14 版本已经进入 [Pre 3 阶段](https://simon.shimmerproject.org/2019/07/31/xfce-4-14pre3-released/)，这个版本中绝大部分组件已经迁移到了 GTK 3。
 
-考虑到本项目成立的目的仅仅是让用户在一个更友好的环境下利用 ArchWiki 提供的方式安装 Arch Linux，而 XFCE 显然比 KDE Plasma 更为轻量。**从下一版本（XFCE 4.14 在 Arch Linux 中可用后 7 天内发布）起，我们将会把 XFCE 作为我们的默认桌面环境。**
+考虑到本项目成立的目的仅仅是让用户在一个更友好的环境下利用 ArchWiki 提供的方式安装 Arch Linux，而 XFCE 显然比 KDE Plasma 更为轻量。**从下一版本（XFCE 4.14 在 Arch Linux 中可用后择日发布）起，我们将会把 XFCE 作为我们的默认桌面环境。**
 
 2019.08.10 将会是最后一个采用 KDE Plasma 桌面的镜像。具体软件包配置档和镜像信息变更情况另行通知。
 
