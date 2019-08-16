@@ -1,4 +1,17 @@
 # 新闻
+## 镜像信息、软件包配置档调整
+> Bobby Rong 发布于 2019.08.16。
+
+2019.08.16 已经上传，从这一版本开始，镜像信息调整如下：
+```
+iso_name=dasyatis
+iso_label="DASYATIS_$(date +%Y%m)"
+iso_publisher="Bobby Rong <rjl931189261@126.com>"
+iso_application="Arch Linux live/rescue CD, featuring the XFCE desktop."
+iso_version=$(date +%Y.%m.%d)
+```
+
+本镜像搭载 Xfce 4.14 桌面，需要注意的是登录管理器仍为 SDDM，搭载的图形化文本编辑器为 Xed。软件包配置档调整请查看 [这个文件](https://github.com/bobby285271/Archiso/edit/master/packages.x86_64)。早期版本使用的配置档文件已经被移动到 `legacy` 分支。
 
 ## 默认桌面环境调整
 > Bobby Rong 发布于 2019.08.10。
@@ -29,7 +42,7 @@
 > Bobby Rong 发布于 2019.06.23。
 
 2019.06.22 已经上传，从这一版本开始，镜像信息调整如下：
-```plain
+```
 iso_name=plasma
 iso_label="PLASMA_$(date +%Y%m)"
 iso_publisher="Bobby Rong <rjl931189261@126.com>"
