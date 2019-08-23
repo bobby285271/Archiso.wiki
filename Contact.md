@@ -1,3 +1,3 @@
 # 联系
-## 维护者
-* Bobby Rong：[linux@bobby285271.top](mailto:linux@bobby285271.top)。
+本项目或 Linux 相关邮件请发至：
+[linux@bobby285271.top](mailto:linux@bobby285271.top)。
