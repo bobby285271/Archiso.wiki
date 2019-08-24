@@ -13,7 +13,7 @@ iso_version=$(date +%Y.%m.%d)
 
 本镜像搭载 Xfce 4.14 桌面，需要注意的是登录管理器仍为 SDDM，搭载的图形化文本编辑器为 Xed。软件包配置档调整请查看 [这个文件](https://github.com/bobby285271/Archiso/edit/master/packages.x86_64)。早期版本使用的配置档文件已经被移动到 `legacy` 分支。
 
-后期镜像不再主动提供百度网盘下载方式，有需要的用户可以发送邮件到 `rjl931189261@126.com` 或新建 Issue 索要。
+后期镜像不再主动提供百度网盘下载方式，有需要的用户可以发送邮件到 `linux@bobby285271.top` 或新建 Issue 索要。
 
 ## 默认桌面环境调整
 > Bobby Rong 发布于 2019.08.10。
